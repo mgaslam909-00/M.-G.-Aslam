@@ -1,10 +1,11 @@
 👋 Hey, 
 I'm M. G. Aslam, an aspiring entrepreneur and technology enthusiast passionate about turning creative ideas into meaningful digital experiences.
-~Building Ideas. Crafting values. Creating Impact.~
+
+#Building Ideas. Crafting values. Creating Impact.
 
 ✨About our farm👉
 ✦ REDRAFT STUDIO
-~Rethink. Redesign. Rebuild.~
+#Rethink. Redesign. Rebuild.
 "A digital venture focused on crafting modern, functional, and visually compelling websites for businesses.
 We believe every business deserves a strong digital identity — and we're here to help create it."
 
@@ -28,4 +29,4 @@ We believe every business deserves a strong digital identity — and we're here 
 
 
 **REDRAFT STUDIO** © 2026  
-~Ideas deserve a better draft.~
+#Ideas deserve a better draft.
